@@ -1,0 +1,42 @@
+{
+  "title": "New Year's Eve",
+  "timesSquareHeader": "ONE TIMES SQUARE · NEW YORK",
+  "countdownToYear": "Countdown to %1",
+  "happyNewYear": "HAPPY NEW YEAR!",
+  "happyNewYearYear": "Welcome to %1!",
+  "days": {
+    "one": "%1 day until New Year's Day",
+    "other": "%1 days until New Year's Day"
+  },
+  "daysShort": {
+    "one": "%1 day left",
+    "other": "%1 days left"
+  },
+  "newYearsEve": "New Year's Eve — drops at midnight!",
+  "newYearsDay": "Happy New Year %1!",
+  "armedStatus": "Auto-drops Dec 31 at 23:59:00",
+  "manualOnlyStatus": "Manual preview mode (auto-drop off)",
+  "preview60": "Preview 60s Drop",
+  "preview12": "Quick 12s Test",
+  "stopCelebration": "Stop Music & Close",
+  "stopMusic": "Stop Auld Lang Syne",
+  "replay": "Replay",
+  "close": "Close",
+  "voiceLabel": "Voice",
+  "voiceRyan": "Ryan (Warm)",
+  "voiceLessac": "Lessac (Clear)",
+  "voiceSystem": "System (espeak)",
+  "autoTriggerLabel": "Auto-open overlay at 23:59:00",
+  "volumeLabel": "Volume",
+  "mute": "Mute",
+  "unmute": "Unmute",
+  "finalMinuteBanner": "FINAL 60 SECONDS",
+  "finalTenBanner": "COUNTDOWN TO MIDNIGHT",
+  "previewBadge": "PREVIEW",
+  "liveBadge": "LIVE",
+  "nowPlaying": "Now Playing: Auld Lang Syne (USAF Heritage of America Band · Public Domain)",
+  "escHint": "Press Esc or click outside to dismiss",
+  "tooltipIdle": "New Year's Eve %1 · %2",
+  "tooltipLive": "New Year's Eve Ball Drop · %1",
+  "tooltipCelebrating": "Happy New Year %1! · Right-click to stop music"
+}

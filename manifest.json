@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.thismortalshade-crypto.new-year",
+  "name": "New Year's Eve Ball Drop",
+  "version": "1.0.0",
+  "author": "Mark Dorgan",
+  "license": "MIT",
+  "description": "Times Square New Year's Eve 60-second descending ball desktop overlay with a natural spoken 10-second countdown, Happy New Year cheer, and public-domain Auld Lang Syne.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "New Year's Eve",
+    "description": "60-second Times Square ball drop overlay with spoken countdown and Auld Lang Syne.",
+    "category": "Fun",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
